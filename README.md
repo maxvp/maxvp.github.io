@@ -15,6 +15,7 @@ site/                    deployed exactly as-is
   index.html             home page (hand-edited)
   projects/index.html    projects page (the list inside it is generated)
   projects/…/*.pdf       project files linked from the projects list
+  MaxPhillips_resume.*   resume (HTML and PDF), generated in resume-python
   style.css              all styles; colors and fonts are at the top
   img/                   headshot and project thumbnails (webp)
   fonts/                 self-hosted EB Garamond (latin subset)
@@ -37,6 +38,7 @@ Refresh the browser after each change.
 - **Home page:** edit `site/index.html` directly.
 - **Styles:** everything is in `site/style.css`. The colors (`--background-color`, `--text-color` and `--border-color`) and font stacks are at the top. The serif is EB Garamond, and the sans and mono fonts use system fonts.
 - **Header and footer:** `site/index.html` and `site/projects/index.html` share the same `<head>` and footer, so change both.
+- **Resume:** don't edit `site/MaxPhillips_resume.html` or `site/MaxPhillips_resume.pdf` directly. Edit `resume.yaml` in [maxvp/resume-python](https://github.com/maxvp/resume-python), generate the files, and copy them here. That repository's README has the steps.
 
 ## Add a project
 
